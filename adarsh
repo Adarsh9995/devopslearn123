@@ -2,5 +2,15 @@ hello dear friend prashant
 hello dear friend Rahul
 this is Adarsh from varanasi banaras
 hello babu
-hello shri
+<<<<<<< HEAD
+<<<<<<< HEAD
 hello beta
+hello dear
+hello shri
+=======
+hello beta
+>>>>>>> f85bec4 (new change)
+=======
+hello beta
+hello dear
+>>>>>>> 4ba34f5 (hew change 1)
